@@ -7,9 +7,7 @@ const RootLayout = () => {
   return (
     <div>
       <Navbar></Navbar>
-      <main
-        className="min-h-[calc(100vh-285px)]"
-      >
+      <main className="min-h-[calc(100vh-285px)]">
         <Outlet></Outlet>
       </main>
       <Footer></Footer>

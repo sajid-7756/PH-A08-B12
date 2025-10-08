@@ -2,6 +2,7 @@ import { Link } from "react-router";
 import AppCards from "../Components/AppCards";
 import Banner from "../Components/Banner";
 import useApps from "../Hooks/useApps";
+import AppRatings from "../Components/AppRatings";
 
 const Home = () => {
   const { apps } = useApps();
