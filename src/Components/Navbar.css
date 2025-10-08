@@ -1,0 +1,13 @@
+a.active {
+    color: #632EE3;
+    position: relative;
+    border-radius: 0px;
+    background: linear-gradient(90deg, transparent, rgba(99, 46, 227, 0.1), transparent);
+    background-size: 200% 100%;
+    animation: gradient-flow 5s infinite;
+}
+
+@keyframes gradient-flow {
+    0% { background-position: -200% 0; }
+    100% { background-position: 200% 0; }
+}
