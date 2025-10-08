@@ -1,7 +1,7 @@
 import { Link, NavLink } from "react-router";
 import "./Navbar.css";
 import logo from "../assets/logo.png";
-import { Github } from "lucide-react";
+import { Github, House } from "lucide-react";
 
 const Navbar = () => {
   return (
@@ -70,7 +70,7 @@ const Navbar = () => {
             <a
               href="https://github.com/sajid-7756"
               target="_blank"
-              className="btn border-none bg-linear-to-r from-[#632EE3]/80 to-[#9F62F2]/80"
+              className="btn text-white border-none bg-linear-to-r from-[#632EE3]/80 to-[#9F62F2]/80"
             >
               <Github /> Contribute
             </a>
