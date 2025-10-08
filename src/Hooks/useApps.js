@@ -10,9 +10,16 @@ const useApps = () => {
     setLoading(true);
 
     axios("/appsData.json")
-      .then((data) => setApps(data.data))
-      .catch((err) => setError(err))
-      .finally(() => setLoading(false));
+      .then((response) => {
+        setTimeout(() => {
+          setApps(response.data);
+          setLoading(false);
+        }, 500);
+      })
+      .catch((err) => {
+        setError(err);
+        setLoading(false);
+      });
   }, []);
 
   return { apps, loading, error };

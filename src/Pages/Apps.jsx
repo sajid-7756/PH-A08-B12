@@ -2,10 +2,25 @@ import { useState } from "react";
 import AppCards from "../Components/AppCards";
 import useApps from "../Hooks/useApps";
 import NoFoundMsg from "../Components/NoFoundMsg";
+import LoadingSpinner from "../Components/LoadingSpinner";
 
 const Apps = () => {
   const [search, setSearch] = useState("");
-  const { apps } = useApps();
+  const { apps, loading } = useApps();
+  const [searchLoading, setSearchLoading] = useState(false);
+
+  if (loading) return <LoadingSpinner></LoadingSpinner>;
+
+  const handleSearch = (e) => {
+    const value = e.target.value;
+    setSearch(value);
+    setSearchLoading(true);
+
+    clearTimeout(window.searchTimer);
+    window.searchTimer = setTimeout(() => {
+      setSearchLoading(false);
+    }, 300);
+  };
 
   const term = search.trim().toLowerCase();
 
@@ -15,7 +30,7 @@ const Apps = () => {
 
   return (
     <>
-      <div className="my-15 space-y-5 flex flex-col justify-center items-center container mx-auto px-5 sm:px-0">
+      <div className="my-15 space-y-5 flex flex-col justify-center items-center container mx-auto px-5 sm:px-0 text-center">
         <div className="flex flex-col items-center space-y-5 w-full">
           <h3 className="text-4xl font-bold">Our All Applications</h3>
           <p className="text-gray-500">
@@ -42,16 +57,19 @@ const Apps = () => {
               </svg>
               <input
                 defaultValue={search}
-                onChange={(e) => setSearch(e.target.value)}
+                onChange={(e) => handleSearch(e)}
                 type="search"
                 placeholder="Search Apps"
               />
             </label>
           </div>
-          {searchProduct.length === 0 ? (
+
+          {searchLoading ? (
+            <LoadingSpinner></LoadingSpinner>
+          ) : searchProduct.length === 0 ? (
             <NoFoundMsg></NoFoundMsg>
           ) : (
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 w-full p-20 sm:p-0">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 w-110 sm:w-full p-20 sm:p-0">
               {searchProduct.map((app) => (
                 <AppCards key={app.id} app={app}></AppCards>
               ))}

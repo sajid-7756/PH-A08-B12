@@ -4,6 +4,8 @@ import Home from "../Pages/Home";
 import Apps from "../Pages/Apps";
 import Installation from "../Pages/Installation";
 import AppDetails from "../Pages/AppDetails";
+import DetailError from "../Pages/DetailError";
+import Error from "../Pages/Error";
 
 const router = createBrowserRouter([
   {
@@ -21,10 +23,15 @@ const router = createBrowserRouter([
       {
         path: "/apps/:id",
         Component: AppDetails,
+        errorElement: <DetailError></DetailError>,
       },
       {
         path: "installation",
         Component: Installation,
+      },
+      {
+        path: "*",
+        Component: Error,
       },
     ],
   },

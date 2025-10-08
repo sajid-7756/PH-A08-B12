@@ -1,4 +1,3 @@
-import React from "react";
 import {
   ResponsiveContainer,
   ComposedChart,
@@ -46,6 +45,7 @@ const AppRatings = ({ app }) => {
           <Bar dataKey="count" barSize={20} fill="#FF8811" />
         </ComposedChart>
       </ResponsiveContainer>
+      <hr className="text-gray-300"/>
     </div>
   );
 };

@@ -25,7 +25,7 @@ const AppDetailS1 = ({ app, handleDisable, disabled }) => {
             </div>
             <div className="my-5 space-y-2">
               <img src={ratingIcon} alt="downloadIcon" />
-              <p>Avarage Ratings</p>
+              <p>Average Ratings</p>
               <h3 className="text-4xl font-bold">{ratingAvg}</h3>
             </div>
             <div className="my-5 space-y-2">

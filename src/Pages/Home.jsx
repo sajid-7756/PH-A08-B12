@@ -2,11 +2,12 @@ import { Link } from "react-router";
 import AppCards from "../Components/AppCards";
 import Banner from "../Components/Banner";
 import useApps from "../Hooks/useApps";
-import AppRatings from "../Components/AppRatings";
+import LoadingSpinner from "../Components/LoadingSpinner";
 
 const Home = () => {
-  const { apps } = useApps();
+  const { apps, loading } = useApps();
   const trandingApp = apps.slice(0, 8);
+  if (loading) return <LoadingSpinner></LoadingSpinner>;
 
   return (
     <div className="my-10">

@@ -4,27 +4,21 @@ import { useState } from "react";
 import AppDetailS1 from "../Components/AppDetailS1";
 import { toast } from "react-toastify";
 import AppRatings from "../Components/AppRatings";
+import AppDescription from "../Components/AppDescription";
+import LoadingSpinner from "../Components/LoadingSpinner";
 
 const AppDetails = () => {
   const [disabled, setDisabled] = useState(false);
   const { id } = useParams();
-  const { apps } = useApps();
-  const app = apps.find((app) => app.id === parseInt(id));
+  const { apps, loading } = useApps();
 
-  const {
-    title,
-    companyName,
-    description,
-    downloads,
-    image,
-    ratingAvg,
-    reviews,
-    size,
-  } = app || {};
+  if (loading) return <LoadingSpinner></LoadingSpinner>;
+
+  const app = apps.find((app) => app.id === parseInt(id));
 
   const handleDisable = () => {
     setDisabled(!disabled);
-    toast(`${title} is succesfully installed`, {
+    toast(`${app.title} is successfully installed`, {
       position: "top-center",
       autoClose: 5000,
       hideProgressBar: false,
@@ -37,15 +31,16 @@ const AppDetails = () => {
   };
 
   return (
-    <div className="container mx-auto my-5 px-5 sm:px-0  w-full">
+    <div className="container mx-auto my-5 px-5 sm:px-0 w-full">
       <AppDetailS1
         app={app}
         handleDisable={handleDisable}
         disabled={disabled}
-      ></AppDetailS1>
+      />
       <div className="w-full h-[300px] sm:h-[400px] mt-5">
-        <AppRatings app={app}></AppRatings>
+        <AppRatings app={app} />
       </div>
+      <AppDescription app={app}></AppDescription>
     </div>
   );
 };
