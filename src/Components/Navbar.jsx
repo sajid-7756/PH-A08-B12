@@ -49,7 +49,7 @@ const Navbar = () => {
             <Link to={"/"} className="text-xl">
               <div className="flex items-center gap-2 text-[#632EE3] font-semibold cursor-pointer">
                 <img className="h-8" src={logo} alt="logo" />
-                <h3>HERO.IO</h3>
+                <h3 className="font-extrabold">HERO.IO</h3>
               </div>
             </Link>
           </div>
