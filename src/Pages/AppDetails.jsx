@@ -1,11 +1,11 @@
 import { useParams } from "react-router";
 import useApps from "../Hooks/useApps";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import AppDetailS1 from "../Components/AppDetailS1";
 import AppRatings from "../Components/AppRatings";
 import AppDescription from "../Components/AppDescription";
 import LoadingSpinner from "../Components/LoadingSpinner";
-import { setInstalled } from "../Utilities/localStorage";
+import { getInstalled, setInstalled } from "../Utilities/localStorage";
 
 const AppDetails = () => {
   const { id } = useParams();
@@ -13,6 +13,12 @@ const AppDetails = () => {
   const [disabled, setDisabled] = useState(false);
 
   const app = apps.find((app) => app.id === parseInt(id));
+
+  useEffect(() => {
+    const installed = getInstalled();
+    const exists = installed.some((item) => item.id === parseInt(id));
+    if (exists) return setDisabled(true);
+  }, [id]);
 
   const handleDisable = () => {
     setDisabled(!disabled);
@@ -24,7 +30,7 @@ const AppDetails = () => {
       {loading ? (
         <LoadingSpinner></LoadingSpinner>
       ) : (
-        <div className="container mx-auto my-5 px-5 sm:px-0 w-full">
+        <div className="container mx-auto py-5 px-5 sm:px-0 w-full">
           <AppDetailS1
             app={app}
             handleDisable={handleDisable}

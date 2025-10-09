@@ -29,7 +29,7 @@ const Apps = () => {
 
   return (
     <>
-      <div className="my-15 space-y-5 flex flex-col justify-center items-center container mx-auto px-5 sm:px-0 text-center">
+      <div className="py-15 space-y-5 flex flex-col justify-center items-center container mx-auto px-5 sm:px-0 text-center">
         <div className="flex flex-col items-center space-y-5 w-full">
           <h3 className="text-4xl font-bold">Our All Applications</h3>
           <p className="text-gray-500">

@@ -6,7 +6,15 @@ const Installation = () => {
   const [installed, setinstallation] = useState(() => getInstalled());
   const [sortOrder, setSortOrder] = useState("none");
 
-  console.log(sortOrder);
+  const sortetApp = (() => {
+    if (sortOrder === "size") {
+      return [...installed].sort((a, b) => a.size - b.size);
+    } else if (sortOrder === "downloads") {
+      return [...installed].sort((a, b) => a.downloads - b.downloads);
+    } else {
+      return installed;
+    }
+  })();
 
   return (
     <>
@@ -33,7 +41,7 @@ const Installation = () => {
         </div>
         <div className="space-y-5 py-5">
           {installed
-            ? installed.map((item) => (
+            ? sortetApp.map((item) => (
                 <InstalledList
                   key={item.id}
                   item={item}

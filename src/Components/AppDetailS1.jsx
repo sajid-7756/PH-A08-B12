@@ -1,4 +1,3 @@
-import { ToastContainer } from "react-toastify";
 import downloadIcon from "../assets/icon-downloads.png";
 import ratingIcon from "../assets/icon-ratings.png";
 import reviewIcon from "../assets/icon-review.png";
@@ -44,7 +43,6 @@ const AppDetailS1 = ({ app, handleDisable, disabled }) => {
         </div>
       </div>
       <hr className="text-gray-300 mt-5" />
-      <ToastContainer />
     </div>
   );
 };
