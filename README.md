@@ -33,7 +33,6 @@ Browse, install, and explore apps with a responsive UI, smooth animations, and p
 | **React Toastify** | 11.0.5 | Toast notifications |
 
 ---
-
 ## ⚙️ Installation & Setup
 
 ```bash
@@ -62,4 +61,6 @@ HERO.IO/
 ├── public/
 └── README.md
 
-Developed by Sajid.
+👨‍💻 Author
+
+Developed by Sajid
