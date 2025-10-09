@@ -12,8 +12,7 @@ const Apps = () => {
   if (loading) return <LoadingSpinner></LoadingSpinner>;
 
   const handleSearch = (e) => {
-    const value = e.target.value;
-    setSearch(value);
+    setSearch(e.target.value);
     setSearchLoading(true);
 
     clearTimeout(window.searchTimer);
