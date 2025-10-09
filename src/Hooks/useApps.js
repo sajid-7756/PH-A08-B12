@@ -14,7 +14,7 @@ const useApps = () => {
         setTimeout(() => {
           setApps(response.data);
           setLoading(false);
-        }, 500);
+        }, 300);
       })
       .catch((err) => {
         setError(err);

@@ -1,5 +1,6 @@
 import { Link } from "react-router";
 import error from "../assets/error-404.png";
+
 const Error = () => {
   return (
     <div className="h-full pt-20 py-20 sm:my-0 flex flex-col justify-center items-center space-y-5 px-5 sm:px-0 text-center">

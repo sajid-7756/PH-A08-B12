@@ -1,5 +1,5 @@
 import { Download } from "lucide-react";
-import star from '../assets/icon-ratings.png'
+import star from "../assets/icon-ratings.png";
 import { Link } from "react-router";
 
 const AppCards = ({ app }) => {

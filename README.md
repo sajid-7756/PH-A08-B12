@@ -1,18 +1,71 @@
-# React + Vite
+🦸‍♂️ HERO.IO — Modern App Store Web Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+HERO.IO is a sleek, modern web application inspired by the app store experience.
+Browse, install, and explore apps with a responsive UI, smooth animations, and persistent local storage — all built with React 19, TailwindCSS 4, and Vite.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🧩 App Listing: Explore all available apps with rich metadata
 
-## React Compiler
+🔍 Instant Search: Debounced search with loading indicators
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+📱 Install & Manage Apps: Save installed apps via LocalStorage
 
-Note: This will impact Vite dev & build performances.
+📊 Interactive Ratings: Visualize app ratings using Recharts
 
-## Expanding the ESLint configuration
+🧭 Seamless Navigation: Built with React Router v7
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🎨 Modern UI: Styled with TailwindCSS v4 and Lucide icons
+
+🔔 Toasts & Alerts: Integrated with React Toastify
+
+🛠️ Tech Stack
+Technology	Version	Purpose
+React	19.1.1	Core frontend library
+React DOM	19.1.1	Rendering for React
+React Router	7.9.3	Client-side routing
+TailwindCSS	4.1.14	Utility-first styling
+@tailwindcss/vite	4.1.14	Tailwind integration for Vite
+Vite	—	Lightning-fast build tool
+Axios	1.12.2	API requests
+Recharts	3.2.1	Data visualization
+Lucide React	0.545.0	Lightweight icon set
+React Toastify	11.0.5	Toast notifications
+⚙️ Installation & Setup
+# Clone the repository
+git clone https://github.com/yourusername/HERO.IO.git
+
+# Navigate into the project
+cd HERO.IO
+
+# Install dependencies
+npm install
+
+# Run the development server
+npm run dev
+
+
+Then open your browser and go to 👉 http://localhost:5173
+
+📁 Folder Structure
+HERO.IO/
+├── src/
+│   ├── assets/           # Images & icons
+│   ├── Components/       # Reusable components (AppCards, Spinner, etc.)
+│   ├── Pages/            # Route pages (Home, Details, Installed, etc.)
+│   ├── Hooks/            # Custom hooks (useApps, etc.)
+│   ├── Utilities/        # LocalStorage utilities
+│   ├── App.jsx           # App routing & layout
+│   └── main.jsx          # Entry point
+├── public/
+└── README.md
+
+🌐 Live Demo
+
+Add your deployment link here (e.g. Vercel, Netlify):
+
+👉 hero-io.vercel.app
+
+👨‍💻 Author
+
+Developed by Sajid

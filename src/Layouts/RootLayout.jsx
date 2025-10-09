@@ -11,6 +11,7 @@ const RootLayout = () => {
         <Outlet></Outlet>
       </main>
       <Footer></Footer>
+
       <ToastContainer
         position="top-center"
         autoClose={2000}

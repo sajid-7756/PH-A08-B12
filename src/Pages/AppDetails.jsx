@@ -14,16 +14,16 @@ const AppDetails = () => {
 
   const app = apps.find((app) => app.id === parseInt(id));
 
+  const handleDisable = () => {
+    setDisabled(true);
+    setInstalled(app);
+  };
+
   useEffect(() => {
     const installed = getInstalled();
     const exists = installed.some((item) => item.id === parseInt(id));
     if (exists) return setDisabled(true);
   }, [id]);
-
-  const handleDisable = () => {
-    setDisabled(!disabled);
-    setInstalled(app);
-  };
 
   return (
     <>

@@ -4,7 +4,7 @@ import logo from "../assets/logo.png";
 const Footer = () => {
   return (
     <div>
-      <footer className="footer sm:footer-horizontal text-base-content  text-white p-10 bg-[#001931]">
+      <footer className="footer sm:footer-horizontal text-white p-10 bg-[#001931]">
         <nav>
           <h6 className="footer-title">
             {" "}

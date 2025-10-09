@@ -11,15 +11,27 @@ const router = createBrowserRouter([
     path: "/",
     Component: RootLayout,
     children: [
-      { index: true, Component: Home },
-      { path: "apps", Component: Apps },
+      {
+        index: true,
+        Component: Home,
+      },
+      {
+        path: "apps",
+        Component: Apps,
+      },
       {
         path: "apps/:id",
         Component: AppDetails,
-        errorElement: <DetailError />, 
+        errorElement: <DetailError />,
       },
-      { path: "installation", Component: Installation },
-      { path: "*", Component: Error },
+      {
+        path: "installation",
+        Component: Installation,
+      },
+      {
+        path: "*",
+        Component: Error,
+      },
     ],
   },
 ]);
