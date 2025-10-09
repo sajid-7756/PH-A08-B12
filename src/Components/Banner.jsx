@@ -19,14 +19,14 @@ const Banner = () => {
           <a
             href="https://play.google.com/store/games?hl=en"
             target="_blank"
-            className="btn"
+            className="btn hover:bg-white"
           >
             <img className="h-5" src={playStore} alt="playstore" /> Download
           </a>
           <a
             href="https://www.apple.com/app-store/"
             target="_blank"
-            className="btn"
+            className="btn hover:bg-white"
           >
             <img className="h-5" src={appleStore} alt="applestore" /> Download
           </a>

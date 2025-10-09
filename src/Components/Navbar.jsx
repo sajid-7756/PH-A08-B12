@@ -1,7 +1,7 @@
 import { Link, NavLink } from "react-router";
 import "./Navbar.css";
 import logo from "../assets/logo.png";
-import { Github, House } from "lucide-react";
+import { Github } from "lucide-react";
 
 const Navbar = () => {
   return (
@@ -48,7 +48,7 @@ const Navbar = () => {
             </div>
             <Link to={"/"} className="text-xl">
               <div className="flex items-center gap-2 text-[#632EE3] font-semibold cursor-pointer">
-                <img className="h-8" src={logo} alt="logo" />
+                <img className="h-10 animate-pulse-glow" src={logo} alt="logo" />
                 <h3 className="font-extrabold">HERO.IO</h3>
               </div>
             </Link>

@@ -7,10 +7,10 @@ const Installation = () => {
   const [sortOrder, setSortOrder] = useState("none");
 
   const sortetApp = (() => {
-    if (sortOrder === "size") {
+    if (sortOrder === "price-asc") {
       return [...installed].sort((a, b) => a.size - b.size);
-    } else if (sortOrder === "downloads") {
-      return [...installed].sort((a, b) => a.downloads - b.downloads);
+    } else if (sortOrder === "price-desc") {
+      return [...installed].sort((a, b) => b.size - a.size);
     } else {
       return installed;
     }
@@ -26,20 +26,21 @@ const Installation = () => {
           </p>
         </div>
       </div>
-      <div className="container mx-auto">
+      <div className="container mx-auto px-5 sm:px-0">
         <div className="flex justify-between items-center">
-          <h5>{installed ? installed.length : "0"} Apps Found</h5>
+          <h5 className="text-2xl font-semibold">
+            {installed ? installed.length : "0"} Apps Found
+          </h5>
           <select
             onChange={(e) => setSortOrder(e.target.value)}
-            defaultValue="Pick a color"
             className="select w-35 md:w-60"
           >
-            <option value={"none"}>Sort Apps by</option>
-            <option value={"size"}>Size</option>
-            <option value={"downloads"}>Downloads</option>
+            <option value={"none"}>Sort by price</option>
+            <option value={"price-asc"}>low &gt; high</option>
+            <option value={"price-desc"}>high &gt; low</option>
           </select>
         </div>
-        <div className="space-y-5 py-5">
+        <div className="space-y-5 py-5 h-5">
           {installed
             ? sortetApp.map((item) => (
                 <InstalledList

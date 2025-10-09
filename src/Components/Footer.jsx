@@ -1,9 +1,20 @@
+import { Link } from "react-router";
+import logo from "../assets/logo.png";
+
 const Footer = () => {
   return (
     <div>
-      <footer className="footer sm:footer-horizontal bg-base-300 text-base-content p-10">
+      <footer className="footer sm:footer-horizontal text-base-content  text-white p-10 bg-[#001931]">
         <nav>
-          <h6 className="footer-title">Services</h6>
+          <h6 className="footer-title">
+            {" "}
+            <Link to={"/"} className="text-xl">
+              <div className="flex items-center gap-2 text-white font-semibold cursor-pointer">
+                <img className="h-10" src={logo} alt="logo" />
+                <h3 className="font-extrabold">HERO.IO</h3>
+              </div>
+            </Link>
+          </h6>
           <a className="link link-hover">Branding</a>
           <a className="link link-hover">Design</a>
           <a className="link link-hover">Marketing</a>

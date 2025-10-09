@@ -2,7 +2,7 @@ import { Link } from "react-router";
 import error from "../assets/error-404.png";
 const Error = () => {
   return (
-    <div className="h-full pt-20 my-20 sm:my-0 flex flex-col justify-center items-center space-y-5 px-5 sm:px-0 text-center">
+    <div className="h-full pt-20 py-20 sm:my-0 flex flex-col justify-center items-center space-y-5 px-5 sm:px-0 text-center">
       <img src={error} alt="error" />
       <h2 className="text-5xl text-[#632EE3] font-bold">Page Not Found</h2>
       <div className="space-x-5">

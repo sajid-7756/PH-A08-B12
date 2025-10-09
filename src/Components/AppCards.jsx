@@ -1,4 +1,5 @@
-import { Download, Star } from "lucide-react";
+import { Download } from "lucide-react";
+import star from '../assets/icon-ratings.png'
 import { Link } from "react-router";
 
 const AppCards = ({ app }) => {
@@ -16,13 +17,13 @@ const AppCards = ({ app }) => {
         <div>
           <h2 className="card-title">{title}</h2>
           <div className="flex justify-between items-center mt-2">
-            <p className="px-1 rounded-md text-green-500 bg-gray-200 flex gap-1 items-center">
+            <p className="px-1 rounded-md text-[#00D390] bg-[#00D390]/10 flex gap-1 items-center">
               <Download className="h-4" />
               {downloads}
             </p>
-            <p className="px-1 rounded-md text-yellow-400 bg-gray-200 text-end flex gap-1 items-center">
+            <p className="px-1 rounded-md text-[#FF8811] bg-[#FF8811]/10 text-end flex gap-1 items-center">
               {" "}
-              <Star className="h-4" /> {ratingAvg}
+              <img className="h-4" src={star} /> {ratingAvg}
             </p>
           </div>
         </div>
