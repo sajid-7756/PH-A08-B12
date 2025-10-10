@@ -39,21 +39,21 @@ const Banner = () => {
         <h3 className="text-4xl text-white font-bold">
           Trusted by Millions, Built for You
         </h3>
-        <div className="flex justify-center items-center gap-50">
+        <div className="flex flex-col sm:flex-row justify-center items-center sm:gap-50 space-y-5">
           <div className="text-white space-y-3">
             <p className="text-sm text-gray-200">Total Downloads</p>
             <p className="text-5xl font-extrabold">29.6M</p>
             <p className="text-sm text-gray-200">21% more than last month</p>
           </div>
           <div className="text-white space-y-3">
-            <p className="text-sm">Total Downloads</p>
-            <p className="text-5xl font-extrabold">29.6M</p>
-            <p className="text-sm text-gray-200">21% more than last month</p>
+            <p className="text-sm">Total Reviews</p>
+            <p className="text-5xl font-extrabold">906K</p>
+            <p className="text-sm text-gray-200">46% more than last month</p>
           </div>
           <div className="text-white space-y-3">
-            <p className="text-sm text-gray-200">Total Downloads</p>
-            <p className="text-5xl font-extrabold">29.6M</p>
-            <p className="text-sm text-gray-200">21% more than last month</p>
+            <p className="text-sm text-gray-200">Active Apps</p>
+            <p className="text-5xl font-extrabold">132+</p>
+            <p className="text-sm text-gray-200">31 more will Launch</p>
           </div>
         </div>
       </div>
