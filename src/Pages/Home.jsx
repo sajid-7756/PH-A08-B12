@@ -10,11 +10,11 @@ const Home = () => {
 
   return (
     <>
-      <title>Hero - Home</title>
       {loading ? (
         <LoadingSpinner></LoadingSpinner>
       ) : (
         <div className="py-10">
+          <title>Hero - Home</title>
           <Banner></Banner>
           <div className="my-5 flex flex-col justify-center items-center space-y-3 text-center">
             <h3 className="text-4xl font-bold">Tranding Apps</h3>

@@ -30,12 +30,12 @@ const Installation = () => {
 
   return (
     <>
-    <title>Hero - Installed Apps</title>
       {loading ? (
         <LoadingSpinner></LoadingSpinner>
       ) : (
         <>
           <div className="pt-20 py-10 flex flex-col justify-center items-center space-y-5 px-5 sm:px-0 text-center">
+            <title>Hero - Installed Apps</title>
             <div className="space-y-5">
               <h3 className="text-4xl font-black">Your Installed Apps</h3>
               <p className="text-gray-500">
@@ -53,7 +53,9 @@ const Installation = () => {
                 onChange={(e) => setSortOrder(e.target.value)}
                 className="select w-35 md:w-60"
               >
-                <option disabled={true} value={"none"}>Sort by price</option>
+                <option disabled={true} value={"none"}>
+                  Sort by price
+                </option>
                 <option value={"price-asc"}>low &gt; high</option>
                 <option value={"price-desc"}>high &gt; low</option>
               </select>

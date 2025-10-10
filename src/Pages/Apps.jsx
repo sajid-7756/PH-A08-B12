@@ -35,11 +35,11 @@ const Apps = () => {
 
   return (
     <>
-    <title>Hero - All Apps</title>
       {loading ? (
         <LoadingSpinner></LoadingSpinner>
       ) : (
         <div className="py-15 space-y-5 flex flex-col justify-center items-center container mx-auto px-5 sm:px-0 text-center">
+          <title>Hero - All Apps</title>
           <div className="flex flex-col items-center space-y-5 w-full">
             <h3 className="text-4xl font-bold">Our All Applications</h3>
             <p className="text-gray-500">
