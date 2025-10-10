@@ -27,10 +27,12 @@ const AppDetails = () => {
 
   return (
     <>
+
       {loading ? (
         <LoadingSpinner></LoadingSpinner>
       ) : (
         <div className="container mx-auto py-5 px-5 sm:px-0 w-full">
+          <title>{app.title}</title>
           <AppDetailS1
             app={app}
             handleDisable={handleDisable}

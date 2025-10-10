@@ -30,6 +30,7 @@ const Installation = () => {
 
   return (
     <>
+    <title>Hero - Installed Apps</title>
       {loading ? (
         <LoadingSpinner></LoadingSpinner>
       ) : (

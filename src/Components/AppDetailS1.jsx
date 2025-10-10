@@ -4,7 +4,7 @@ import reviewIcon from "../assets/icon-review.png";
 const AppDetailS1 = ({ app, handleDisable, disabled }) => {
   const { title, companyName, downloads, image, ratingAvg, reviews, size } =
     app || {};
-
+console.log(title)
   return (
     <div>
       <div className="flex flex-col items-center sm:flex-row gap-10 mt-10">

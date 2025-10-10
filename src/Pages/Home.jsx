@@ -10,6 +10,7 @@ const Home = () => {
 
   return (
     <>
+      <title>Hero - Home</title>
       {loading ? (
         <LoadingSpinner></LoadingSpinner>
       ) : (

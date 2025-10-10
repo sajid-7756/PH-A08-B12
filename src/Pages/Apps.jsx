@@ -35,6 +35,7 @@ const Apps = () => {
 
   return (
     <>
+    <title>Hero - All Apps</title>
       {loading ? (
         <LoadingSpinner></LoadingSpinner>
       ) : (
